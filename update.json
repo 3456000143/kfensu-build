@@ -1,10 +1,9 @@
-
-  "versionCode": 198,
-  "versionName": "2.6.2",
-  "url": "https://github.com/3456000143/kfensu-build/raw/main/FENZHI-Tool-v2.6.2.apk",
-  "noticeTitle": "FENZHI Tool v2.6.2 更新公告",
-  "notice": "本次更新：\n\n新增\n· ROM 下载移到主页，第一屏就能看到\n· 主页调整为：文件管理 / 下载器 / ROM 下载 / 刷机工具\n· 主页新增「设置」入口（主题 · 权限 · 日志）\n\n优化\n· 刷机工具界面重做：设备状态 / 三步刷入 / 快捷操作 / 欧加模板\n· 刷机支持选择任意 img / bin / zip 文件，自动生成命令\n· 环境检测补齐到 61 个阶段、100+ 项\n\n修复\n· 功能页与主页重复的入口",
-  "log": "1. ROM 下载移到主页\n2. 主页新增设置入口\n3. 刷机工具支持选择文件刷入\n4. 环境检测项补齐",
+{
+  "versionCode": 208,
+  "versionName": "2.8.2",
+  "url": "https://github.com/3456000143/kfensu-build/raw/main/FENZHI-Tool-v2.8.2.apk",
+  "noticeTitle": "FENZHI Tool v2.8.2 更新公告",
+  "notice": "本次更新：\n\n新增\n· 一键临时 root：内置 DirtyFrag 引擎，不用电脑、不用第二款 App，点一下就拿临时 root\n· Payload 解包：支持 payload.bin / OTA ZIP（无需解压）/ 链接，可勾选分区、看进度、随时停止\n\n优化\n· 「一键临时 root」图标换成盾牌四象限，颜色跟随主色调\n· 隐藏引擎更名「FZ引擎」，不显示桌面图标，由工具箱自动安装\n· Payload 解包页重做：路径输入、读取包信息、全选与勾选、进度条、带时间戳日志\n\n修复\n· 引擎安装包读取失败（打包路径分隔符问题）\n· 引擎安装被系统中止（改用系统安装器）\n· 提权时跨线程刷新界面导致的闪退\n· 首页卡片排布错位\n\n注意\n· 临时 root 重启即失效，重进工具箱点一次即可\n· 需要 Android 9+、已装 KernelSU / SukiSU / KSU-Next\n· 新补丁机型可能无法提权（漏洞已修复，不是工具故障）\n· Payload 解包只支持完整 OTA，增量包的 MOVE / SOURCE_COPY 无法离线还原",
+  "log": "1. 新增一键临时 root（内置 DirtyFrag，免电脑）\n2. 新增 Payload 解包（payload.bin / OTA ZIP / 链接）\n3. root 图标换成盾牌四象限，跟随主色调\n4. 隐藏引擎更名「FZ引擎」\n5. 修复引擎装不上、提权闪退、首页卡片错位",
   "force": false
 }
-
