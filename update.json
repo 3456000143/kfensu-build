@@ -1,9 +1,9 @@
 {
-  "versionCode": 208,
-  "versionName": "2.8.2",
-  "url": "https://github.com/3456000143/kfensu-build/raw/main/FENZHI-Tool-v2.8.2.apk",
-  "noticeTitle": "FENZHI Tool v2.8.2 更新公告",
-  "notice": "本次更新：\n\n新增\n· 一键临时 root：内置 DirtyFrag 引擎，不用电脑、不用第二款 App，点一下就拿临时 root\n· Payload 解包：支持 payload.bin / OTA ZIP（无需解压）/ 链接，可勾选分区、看进度、随时停止\n\n优化\n· 「一键临时 root」图标换成盾牌四象限，颜色跟随主色调\n· 隐藏引擎更名「FZ引擎」，不显示桌面图标，由工具箱自动安装\n· Payload 解包页重做：路径输入、读取包信息、全选与勾选、进度条、带时间戳日志\n\n修复\n· 引擎安装包读取失败（打包路径分隔符问题）\n· 引擎安装被系统中止（改用系统安装器）\n· 提权时跨线程刷新界面导致的闪退\n· 首页卡片排布错位\n\n注意\n· 临时 root 重启即失效，重进工具箱点一次即可\n· 需要 Android 9+、已装 KernelSU / SukiSU / KSU-Next\n· 新补丁机型可能无法提权（漏洞已修复，不是工具故障）\n· Payload 解包只支持完整 OTA，增量包的 MOVE / SOURCE_COPY 无法离线还原",
-  "log": "1. 新增一键临时 root（内置 DirtyFrag，免电脑）\n2. 新增 Payload 解包（payload.bin / OTA ZIP / 链接）\n3. root 图标换成盾牌四象限，跟随主色调\n4. 隐藏引擎更名「FZ引擎」\n5. 修复引擎装不上、提权闪退、首页卡片错位",
+  "versionCode": 215,
+  "versionName": "2.9.6",
+  "url": "https://github.com/3456000143/kfensu-build/raw/main/FENZHI-Tool-v2.9.6.apk",
+  "noticeTitle": "FENZHI Tool v2.9.6 更新公告",
+  "notice": "【新增】游戏助手：安卓 ID 重置 / 游戏环境清理（白名单）/ 游戏内悬浮球 / 设备标记保护\n【新增】临时 root 可选 ROOT 管理器（面具）：KernelSU、SukiSU、KSU-Next、MiLKSU，选谁就用谁的 ksud 去 late-load\n【优化】文件管理按类型显示图标：APK 是安卓头、压缩包是带拉链的盒子、文本是带横线的文档、图片/视频/音频/PDF/代码各有专属图标，颜色沿用工具箱色板\n【优化】环境配置模块「一键配置」变 8 步，最后一步自动清理风险文件（Recovery 痕迹 / 框架日志 / 安装残留 / 隐藏模块痕迹）\n【修复】Payload 解包云端 OTA ZIP 失败：现在能直接解析 7.5 GB 的 MIUI 全量包（ZIP64 + HTTP Range 定位 payload.bin，不下载整包）\n【修复】悬浮球长按关闭不生效、点击时主线程卡顿、后台关闭失败\n【修复】环境配置执行到第 8 步会把前面日志清空；嵌套清理可能删掉正在运行的安装脚本\n【提示】本次更新不改变已有配置，直接覆盖安装即可；安卓 ID 重置需要 root 权限，改完建议清一次目标游戏数据\n感谢一路支持，有问题群里 @我",
+  "log": "v2.9.6 (215)\n- 新增：游戏助手（安卓 ID 重置、游戏环境清理、悬浮球、设备标记保护）\n- 新增：临时 root 可选面具（KernelSU / SukiSU / KSU-Next / MiLKSU）\n- 优化：文件管理按类型显示图标 + 显示文件大小\n- 优化：环境配置 8 步，末尾自动清理风险文件\n- 修复：云端 OTA ZIP 解包失败（ZIP64 + Range 直读）\n- 修复：悬浮球长按/ANR/关闭问题\n- 修复：环境配置日志被第 8 步清空、临时目录误删",
   "force": false
 }
