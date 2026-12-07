@@ -1,9 +1,9 @@
 {
-  "versionCode": 223,
-  "versionName": "2.9.14",
-  "url": "https://github.com/3456000143/kfensu-build/raw/main/FENZHI-Tool-v2.9.14.apk",
-  "noticeTitle": "FENZHI Tool v2.9.14 更新公告",
+  "versionCode": 224,
+  "versionName": "2.9.8",
+  "url": "https://github.com/3456000143/kfensu-build/raw/main/FENZHI-Tool-v2.9.8.apk",
+  "noticeTitle": "FENZHI Tool v2.9.8 更新公告",
   "notice": "【新增】垃圾清理：扫描大文件（≥100MB）、安装包、大视频、应用缓存、日志，勾选后一键删除并显示释放空间\n【新增】工作台（设置 → 工作台）：终端式指令台，输入指令直接跑隐藏功能，未知指令按 shell 执行\n【优化】游戏清理卡片加实时终端，逐步显示结束的应用、清的缓存与日志\n【优化】「一键加速」统一改名「一键清理」；首页「垃圾清理」入口改为「游戏清理」\n【提示】垃圾清理需要 root 或 Shizuku；覆盖安装即可，不丢配置。",
-  "log": "v2.9.14 (223)\n- 新增：垃圾清理（大文件 / APK / 视频 / 缓存 / 日志）\n- 新增：工作台（设置内），输入指令执行隐藏功能\n- 优化：游戏清理加实时终端\n- 优化：一键加速 → 一键清理；垃圾清理 → 游戏清理入口",
+  "log": "v2.9.8 (224)\n- 新增：垃圾清理（大文件 / APK / 视频 / 缓存 / 日志）\n- 新增：工作台（设置内），输入指令执行隐藏功能\n- 优化：游戏清理加实时终端\n- 优化：一键加速 → 一键清理；垃圾清理 → 游戏清理入口",
   "force": false
 }
